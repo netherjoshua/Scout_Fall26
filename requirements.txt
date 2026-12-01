@@ -1,0 +1,12 @@
+anthropic
+python-dotenv
+pandas
+streamlit
+langchain
+langchain-anthropic
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+pypdf
+sentence-transformers
